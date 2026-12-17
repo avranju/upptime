@@ -1,7 +1,7 @@
 url: https://writebook.nerdworks.dev
-status: up
-code: 200
-responseTime: 1130
-lastUpdated: 2026-12-17T02:55:51.637Z
+status: down
+code: 502
+responseTime: 4233
+lastUpdated: 2026-12-17T18:09:41.656Z
 startTime: 2025-07-07T04:23:41.156Z
 generator: Upptime <https://github.com/upptime/upptime>
